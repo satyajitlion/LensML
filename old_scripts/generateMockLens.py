@@ -1,6 +1,6 @@
 import math
 import os
-import constants as c
+import LensML.old_scripts.constants as c
 import numpy as np
 import matplotlib.pyplot as plt
 import pygravlens as gl

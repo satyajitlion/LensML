@@ -1,7 +1,9 @@
 numpy
-pandas
-sympy
-matplotlib
-astropy
 scipy
+astropy
 shapely
+matplotlib
+torch
+emcee
+corner
+arviz
