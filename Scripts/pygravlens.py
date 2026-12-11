@@ -1655,7 +1655,7 @@ class lensmodel:
     # - rotate: whether to apply random rotations
     # - refimg: if given, compute differential deflections relative
     #     to the specified image; if None, use full deflections;
-    #     NOTE: if refimg is used, the corresponding entries from the
+    #     note: if refimg is used, the corresponding entries from the
     #     mean vector and covariance matrix are omitted (since they would
     #     be identically 0)
     # - fullout: whether to return all of the samples as well as the
